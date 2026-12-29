@@ -1,0 +1,1356 @@
+TY  - JOUR
+AU  - 尹香
+AU  - 冯全源
+TI  - 具有失调和延时补偿的低功耗RC振荡器
+JO  - 微电子学
+PY  - 2026
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-MINI202603003.htm
+N1  - SMIC 0.18 μm；斩波消除比较器失调，并提取延时路径进行补偿；低功耗高稳定 RC 振荡器。CNKI 题录、年期与摘要已核。
+N1  - 56(3): 393–400
+ID  - T01
+ER  -
+
+TY  - JOUR
+AU  - 于浩
+AU  - 杨兵
+TI  - 一种低温漂张弛振荡器设计
+JO  - 中国集成电路
+PY  - 2025
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-JCDI202510009.htm
+N1  - 电压模张弛振荡器；双电容优化电平翻转；低温漂带隙基准提供参考电流与电压；基于 Cadence 设计，面向宽温低温度系数。
+N1  - 34(10): 51–57
+ID  - T02
+ER  -
+
+TY  - JOUR
+AU  - 任世佳
+AU  - 王洛尧
+AU  - 骆妙艺
+AU  - 王煜文
+AU  - 毛升贵
+AU  - 王锋
+TI  - 一种比较器延迟补偿的张弛振荡器
+JO  - 微电子学
+PY  - 2025
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-MINI202504006.htm
+N1  - 将电容充电峰值电压箝位至基准以补偿比较器延迟；SMIC 0.18 μm，含电路与版图；后仿 640 kHz，−40–125 °C（摘要后半被数据库截断）。
+N1  - 55(4): 543–548
+ID  - T03
+ER  -
+
+TY  - THES
+AU  - 李浩玮
+TI  - 基于锁频环的高精度RC张弛振荡器电路研究
+PB  - 电子科技大学
+PY  - 2025
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10614-1025404718.htm
+N1  - FLL 高精度 RC 张弛振荡器；关键词含锁频环、工艺修调、温度补偿；CNKI 题录与摘要首段已核。
+N1  - 硕士学位论文
+ID  - T04
+ER  -
+
+TY  - THES
+AU  - 黄强
+TI  - 高精度高稳定度片上RC振荡器设计
+PB  - 西南交通大学
+N1  - 任务书指定文献。当前 CNKI 公开检索未返回记录，年份、摘要、校内获取方式需用学校数据库进一步核验；本资料包不补造缺失字段。
+N1  - 硕士学位论文
+ID  - T05
+ER  -
+
+TY  - JOUR
+AU  - 危林峰
+AU  - 李文昌
+AU  - 尹韬
+AU  - 刘剑
+AU  - 张天一
+TI  - 一种低温漂张弛振荡器设计
+JO  - 半导体技术
+PY  - 2023
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-BDTJ202301005.htm
+N1  - 以 MOS 阈值电压作比较参考，避免比较器失调的影响；偏置电流与阈值电压相关，抵消参考温度系数；并/串联复合电阻。
+N1  - 48(1): 31–36+72
+ID  - T06
+ER  -
+
+TY  - JOUR
+AU  - 穆新华
+AU  - 李琴琴
+AU  - 唐威
+AU  - 马姗姗
+AU  - 王江涛
+TI  - 一种高精度可调频张弛振荡器的设计
+JO  - 电子元件与材料
+PY  - 2021
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-DZAL202101008.htm
+N1  - 两级运放负反馈钳位输入，外接电阻调充电电流；三端比较器；模式选择与片外时钟同步，面向多相电源系统。
+N1  - 40(1): 42–46+53
+ID  - T07
+ER  -
+
+TY  - JOUR
+AU  - 李鹏程
+TI  - 面向物联网应用的低温漂低功耗RC张弛振荡器研究
+JO  - 湖北工业大学
+PY  - 2026
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10500-1026355425.htm
+N1  - 面向 IoT 的低温漂、低功耗 RC 张弛振荡器；关键词为温度补偿、斩波技术、可调频。适合追踪 2026 年国内研究热点。
+N1  - 硕士学位论文
+ID  - C01
+ER  -
+
+TY  - JOUR
+AU  - 王瀚霖
+AU  - 姜帆
+AU  - 左石凯
+TI  - 一种负温补偿的片上张弛振荡器电路设计
+JO  - 厦门理工学院学报
+PY  - 2026
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-LGZY202601003.htm
+N1  - 以 MIM 电容为核心补偿对象，引入负温度系数偏置与可修调电阻阵列，基于 0.18 μm CMOS 工艺设计负温补偿。
+N1  - 2026(1)
+ID  - C02
+ER  -
+
+TY  - JOUR
+AU  - 周镇峰
+TI  - 低功耗高稳定性RC张弛振荡器研究与设计
+JO  - 华南理工大学
+PY  - 2025
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10561-1025856126.htm
+N1  - 关键词为比例参考源、Sigma-Delta 参考源、自时钟；针对工艺/温度/电源引起的频率不稳定，兼顾功耗与稳定性。
+N1  - 硕士学位论文
+ID  - C03
+ER  -
+
+TY  - JOUR
+AU  - 胡澳
+TI  - 面向智能无线传感器的低功耗张弛振荡器设计
+JO  - 华中科技大学
+PY  - 2024
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10487-1025254509.htm
+N1  - 面向智能无线传感器；强调低功耗与高稳定性片上时钟源，可作为应用背景与系统指标论证参考。
+N1  - 硕士学位论文
+ID  - C04
+ER  -
+
+TY  - JOUR
+AU  - 邓光宏
+TI  - 基于40 nm工艺的234 MHz高精度RC张弛振荡器设计
+JO  - 兰州大学
+PY  - 2024
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10730-1024610120.htm
+N1  - 少见的 40 nm 工艺高精度 RC 张弛振荡器学位论文，目标 234 MHz；可重点查阅其 40 nm 器件选型、修调与版图/后仿章节。
+N1  - 硕士学位论文
+ID  - C05
+ER  -
+
+TY  - JOUR
+AU  - 孙光明
+TI  - 适用于SOC芯片低温漂高精度RC张弛振荡器设计
+JO  - 苏州大学
+PY  - 2023
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10285-1023136501.htm
+N1  - 面向 SoC 的低温漂、高精度 RC 张弛振荡器；适合参考芯片级接口、修调与测试方案。
+N1  - 硕士学位论文
+ID  - C06
+ER  -
+
+TY  - JOUR
+AU  - 孙佳男
+TI  - 基于积分误差反馈的张弛振荡器设计
+JO  - 东南大学
+PY  - 2023
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10286-1025214586.htm
+N1  - 用积分误差反馈降低 RC 时间常数与温度/电压引起的频率误差；与 VAF、FLL 同属“平均误差”路线。
+N1  - 硕士学位论文
+ID  - C07
+ER  -
+
+TY  - JOUR
+AU  - 张铃
+TI  - 高精度低温漂张弛振荡器研究与设计
+JO  - 重庆大学
+PY  - 2023
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10611-1023766682.htm
+N1  - 面向生物医疗芯片；研究高精度、低温漂张弛振荡器，关注低频低幅生物电信号采集对时钟的需求。
+N1  - 硕士学位论文
+ID  - C08
+ER  -
+
+TY  - JOUR
+AU  - 黄宇粮
+TI  - 基于张弛振荡器的高精度时钟的设计与应用
+JO  - 兰州大学
+PY  - 2023
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10730-1023598353.htm
+N1  - 从系统应用角度研究基于张弛振荡器的高精度时钟；可参考系统架构、指标分解与验证方法。
+N1  - 硕士学位论文
+ID  - C09
+ER  -
+
+TY  - JOUR
+AU  - 黄家
+TI  - 可校准高精度片上RC张弛振荡器的研究与设计
+JO  - 电子科技大学
+PY  - 2023
+UR  - https://cdmd.cnki.com.cn/Article/CDMD-10614-1023593357.htm
+N1  - 以“可校准”为关键词；适合研究修调码生成、校准算法与片上辅助电路。
+N1  - 硕士学位论文
+ID  - C10
+ER  -
+
+TY  - JOUR
+AU  - 袁宇杰
+AU  - 韦保林
+AU  - 韦雪明
+AU  - 徐卫林
+AU  - 段吉海
+TI  - 一种适用于能量收集系统的低功耗张弛振荡器
+JO  - 微电子学
+PY  - 2023
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-MINI202301008.htm
+N1  - 针对低电压能量收集，用自偏置 Cascode 复合晶体管替代大电阻，实现低功耗、小面积、低温度系数。
+N1  - 2023(1)
+ID  - C11
+ER  -
+
+TY  - JOUR
+AU  - 田文文
+AU  - 李娜
+TI  - 一种高精度全集成50MHz振荡器
+JO  - 微电子学
+PY  - 2023
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-MINI202301006.htm
+N1  - 采用平均电压反馈（VAF）与一次性自动频率校正，利用外部参考时钟完成高精度校准；50 MHz 全集成。
+N1  - 2023(1)
+ID  - C12
+ER  -
+
+TY  - JOUR
+AU  - 李卓东
+AU  - 何文劼
+TI  - 基于张弛振荡器的高精度体温计芯片设计
+JO  - 集成电路应用
+PY  - 2023
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-JCDL202302006.htm
+N1  - 把热敏电阻变化转换为频率信号，用张弛振荡器实现温度测量；属于应用扩展，不是时钟精度主线。
+N1  - 2023(2)
+ID  - C13
+ER  -
+
+TY  - JOUR
+AU  - 杜玉远
+AU  - 闫爱云
+AU  - 金硕巍
+TI  - 基于电压平均反馈的高精度张弛振荡器设计
+JO  - 集成电路应用
+PY  - 2022
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-JCDL202211001.htm
+N1  - 双比较器/双充放电电容消除放电时间影响，电压平均反馈消除比较器传输延迟；Csmc 0.18 μm 仿真，频率精度最高 ±0.2%。
+N1  - 2022(11)
+ID  - C14
+ER  -
+
+TY  - JOUR
+AU  - 陈天昊
+AU  - 李富华
+AU  - 马志寅
+TI  - 一种新型高精度低功耗的张弛振荡器设计
+JO  - 电子与封装
+PY  - 2022
+UR  - https://www.cnki.com.cn/Article/CJFDTOTAL-DYFZ202203012.htm
+N1  - RC 充放电 + 有源滤波器 + 偏置；单比较器电位反转；相反温度系数电阻混合补偿，有源滤波器产生电压反馈。
+N1  - 2022(3)
+ID  - C15
+ER  -
+
+TY  - JOUR
+AU  - Yusuke Tokunaga
+AU  - Shiro Sakiyama
+AU  - Akinori Matsumoto
+AU  - Shiro Dosho
+TI  - An On-Chip CMOS Relaxation Oscillator With Voltage Averaging Feedback
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2010
+DO  - 10.1109/jssc.2010.2048732
+UR  - https://doi.org/10.1109/jssc.2010.2048732
+N1  - 采用电压平均反馈的片上 CMOS 张弛振荡器；VAF 是“用环路平均换来低延迟敏感度”的经典路线；适合作为延迟补偿和低频噪声抑制的对照方案。设计时要交代环路带宽、启动时间与稳定性。
+N1  - 45(6): 1150–1158
+ID  - E01
+ER  -
+
+TY  - JOUR
+AU  - Urs Denier
+TI  - Analysis and Design of an Ultralow-Power CMOS Relaxation Oscillator
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2010
+DO  - 10.1109/tcsi.2010.2041504
+UR  - https://doi.org/10.1109/tcsi.2010.2041504
+N1  - 超低功耗 CMOS 张弛振荡器的分析与设计；适合学习张弛振荡器的温度与功耗建模方法；但其 3.3 kHz、纳瓦级工作点与 1 MHz、3.3 V 设计不在同一设计空间。
+N1  - 57(8): 1973–1982
+ID  - E02
+ER  -
+
+TY  - JOUR
+AU  - Myungjoon Choi
+AU  - Taekwang Jang
+AU  - Suyoung Bang
+AU  - Yao Hong Shi
+AU  - David T. Blaauw
+AU  - Dennis Sylvester
+TI  - A 110 nW Resistive Frequency Locked On-Chip Oscillator with 34.3 ppm/°C Temperature Stability for System-on-Chip Designs
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2016
+DO  - 10.1109/jssc.2016.2586178
+UR  - https://doi.org/10.1109/jssc.2016.2586178
+N1  - 110 nW 电阻式频率锁定片上振荡器，34.3 ppm/°C；证明“把低频误差积分进 FLL”可以绕开比较器延迟瓶颈；代价是额外放大器、开关电容和环路稳定性设计。
+N1  - 51(9): 2106–2118
+ID  - E03
+ER  -
+
+TY  - JOUR
+AU  - Ningxi Liu
+AU  - Rishika Agarwala
+AU  - Anjana Dissanayake
+AU  - Daniel S. Truesdell
+AU  - Sumanth Kamineni
+AU  - Benton Highsmith Calhoun
+TI  - A 2.5 ppm/°C 1.05-MHz Relaxation Oscillator With Dynamic Frequency-Error Compensation and Fast Start-Up Time
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2019
+DO  - 10.1109/jssc.2019.2911208
+UR  - https://doi.org/10.1109/jssc.2019.2911208
+N1  - 2.5 ppm/°C、1.05 MHz 动态频率误差补偿张弛振荡器；1 MHz 级别的高精度标杆，说明“模拟一阶 + 数字二阶”是可行路径；但依赖温度传感器与校准逻辑。
+N1  - 54(7): 1952–1959
+ID  - E04
+ER  -
+
+TY  - JOUR
+AU  - Jiacheng Wang
+AU  - Wang Ling Goh
+AU  - Xin Liu
+AU  - Jun Zhou
+TI  - A 12.77-MHz 31 ppm/°C On-Chip RC Relaxation Oscillator With Digital Compensation Technique
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2016
+DO  - 10.1109/tcsi.2016.2593705
+UR  - https://doi.org/10.1109/tcsi.2016.2593705
+N1  - 12.77 MHz、31 ppm/°C 数字补偿片上 RC 张弛振荡器；复制比较器 + 数字延迟调谐是“无片外基准”的实用组合；适合写进技术路线对比。
+N1  - 63(11): 1816–1824
+ID  - E05
+ER  -
+
+TY  - JOUR
+AU  - Nima Sadeghi
+AU  - Alireza Sharif-Bakhtiar
+AU  - Shahriar Mirabbasi
+TI  - A 0.007-mm² 108-ppm/°C 1-MHz Relaxation Oscillator for High-Temperature Applications up to 180 °C in 0.13-μm CMOS
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2013
+DO  - 10.1109/tcsi.2012.2226500
+UR  - https://doi.org/10.1109/tcsi.2012.2226500
+N1  - 面向高温应用的 1 MHz、108 ppm/°C 张弛振荡器；温度补偿不仅是“零 TC 电阻”，还要考虑漏电与电容非理想；高温验证方法值得借鉴。
+N1  - 60(7): 1692–1701
+ID  - E06
+ER  -
+
+TY  - JOUR
+AU  - Kuo-Ken Huang
+AU  - David D. Wentzloff
+TI  - A 1.2-MHz 5.8-μW Temperature-Compensated Relaxation Oscillator in 130-nm CMOS
+JO  - IEEE Transactions on Circuits & Systems II Express Briefs
+PY  - 2014
+DO  - 10.1109/tcsii.2014.2312634
+UR  - https://doi.org/10.1109/tcsii.2014.2312634
+N1  - 1.2 MHz、5.8 μW 温度补偿张弛振荡器；“用网络零点而不是特殊电阻”是低成本温度补偿思路；但温区较窄，不能直接满足 −40–125 °C。
+N1  - 61(5): 334–338
+ID  - E07
+ER  -
+
+TY  - JOUR
+AU  - Yu-Kai Tsai
+AU  - Liang-Hung Lu
+TI  - A 51.3-MHz 21.8-ppm/°C CMOS Relaxation Oscillator With Temperature Compensation
+JO  - IEEE Transactions on Circuits & Systems II Express Briefs
+PY  - 2016
+DO  - 10.1109/tcsii.2016.2581825
+UR  - https://doi.org/10.1109/tcsii.2016.2581825
+N1  - 51.3 MHz、21.8 ppm/°C 复合电阻温度补偿张弛振荡器；复合电阻是版图上可实现的温度补偿手段；同时报告温度与电源两项指标，适合作为论文表格范式。
+N1  - 64(5): 490–494
+ID  - E08
+ER  -
+
+TY  - JOUR
+AU  - Josip Mikulić
+AU  - Gregor Schatzberger
+AU  - Adrijan Barić
+TI  - A 1-MHz Relaxation Oscillator Core Employing a Self-Compensating Chopped Comparator Pair
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2019
+DO  - 10.1109/tcsi.2019.2895288
+UR  - https://doi.org/10.1109/tcsi.2019.2895288
+N1  - 采用自补偿斩波比较器对的 1 MHz 张弛振荡器核心；与任务书 1 MHz、3.3 V 最接近的原型之一，证明“斩波 + 1 MHz”可行；其 0.35 μm 器件与 40 nm 尺寸/匹配需重新设计。
+N1  - 66(5): 1728–1736
+ID  - E09
+ER  -
+
+TY  - CONF
+AU  - Josip Mikulić
+AU  - Gregor Schatzberger
+AU  - Adrijan Barić
+TI  - A 1-MHz on-chip relaxation oscillator with comparator delay cancelation
+T2  - European Solid-State Circuits Conference (ESSCIRC)
+PY  - 2017
+DO  - 10.1109/esscirc.2017.8094534
+UR  - https://doi.org/10.1109/esscirc.2017.8094534
+N1  - 具有比较器延迟抵消的 1 MHz 片上张弛振荡器；“延迟抵消”路线在 1 MHz、3–4.5 V 条件下有实测支撑；可作为主方案对照，但在 40 nm 需重新处理薄栅漏电和匹配。
+N1  - : 95–98
+ID  - E10
+ER  -
+
+TY  - JOUR
+AU  - Yian Chang
+AU  - Trio Adiono
+AU  - Amy Hamidah Salman
+AU  - Shen-Iuan Liu
+TI  - An On-Chip Relaxation Oscillator With Comparator Delay Compensation
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+PY  - 2018
+DO  - 10.1109/tvlsi.2018.2882376
+UR  - https://doi.org/10.1109/tvlsi.2018.2882376
+N1  - 带比较器延迟补偿的片上张弛振荡器；数字延迟补偿可将 TC 从 618 降到 94 ppm/°C，但电源灵敏度仍高；提醒我们“温度好 ≠ 全 PVT 好”。
+N1  - 27(4): 969–973
+ID  - E11
+ER  -
+
+TY  - JOUR
+AU  - Haowei Jiang
+AU  - Po-Han Peter Wang
+AU  - Patrick P. Mercier
+AU  - Drew A. Hall
+TI  - A 0.4-V 0.93-nW/kHz Relaxation Oscillator Exploiting Comparator Temperature-Dependent Delay to Achieve 94-ppm/°C Stability
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2018
+DO  - 10.1109/jssc.2018.2859834
+UR  - https://doi.org/10.1109/jssc.2018.2859834
+N1  - 利用比较器 CTAT 延迟的 0.4 V、0.93 nW/kHz 张弛振荡器；把“延迟”当作可设计的温度元件，而不是只当误差；但只适用于延时占比大的低频低电压设计。
+N1  - 53(10): 3004–3011
+ID  - E12
+ER  -
+
+TY  - JOUR
+AU  - Shao-Yung Lu
+AU  - Yu‐Te Liao
+TI  - A Low-Power, Differential Relaxation Oscillator With the Self-Threshold-Tracking and Swing-Boosting Techniques in 0.18-μm CMOS
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2018
+DO  - 10.1109/jssc.2018.2877927
+UR  - https://doi.org/10.1109/jssc.2018.2877927
+N1  - 采用自阈值跟踪与摆幅提升的低功耗差分张弛振荡器；“阈值跟踪 + 摆幅提升”同时照顾 PVT 与噪声，是 40 nm 低压设计可借鉴的组合；但 3.3 V I/O 器件的阈值比例不同。
+N1  - 54(2): 392–402
+ID  - E13
+ER  -
+
+TY  - JOUR
+AU  - Ka‐Meng Lei
+AU  - Pui‐In Mak
+AU  - Rui Paulo Martins
+TI  - A 0.35-V 5,200-μm² 2.1-MHz Temperature-Resilient Relaxation Oscillator With 667 fJ/Cycle Energy Efficiency Using an Asymmetric Swing-Boosted RC Network and a Dual-Path Comparator
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2021
+DO  - 10.1109/jssc.2021.3067051
+UR  - https://doi.org/10.1109/jssc.2021.3067051
+N1  - 0.35 V、5200 μm² 温度和电源鲁棒的双路径比较器张弛振荡器；在低电压下用“摆幅/共模工程”换取性能，思路与 3.3 V 相反但可借鉴其延迟跟踪。
+N1  - 56(9): 2701–2710
+ID  - E14
+ER  -
+
+TY  - JOUR
+AU  - Yueduo Liu
+AU  - Zihao Zhu
+AU  - Rongxin Bao
+AU  - Jiahui Lin
+AU  - Jun Yin
+AU  - Qiang Li
+AU  - Pui‐In Mak
+AU  - Shiheng Yang
+TI  - A Compact Sub-nW/kHz Relaxation Oscillator Using a Negative-Offset Comparator With Chopping and Piecewise Charge-Acceleration in 28-nm CMOS
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2023
+DO  - 10.1109/tcsi.2023.3326351
+UR  - https://doi.org/10.1109/tcsi.2023.3326351
+N1  - 28 nm 负失调比较器、斩波与分段电荷加速的紧凑型张弛振荡器；斩波不仅用于低噪声，也可作为失调与温度补偿的一部分；但 1 点校准和 kHz 工作点说明其精度来源并非“免校准”。
+N1  - 71(2): 515–525
+ID  - E15
+ER  -
+
+TY  - JOUR
+AU  - Anand Savanth
+AU  - Alex S. Weddell
+AU  - James Myers
+AU  - David Flynn
+AU  - Bashir M. Al‐Hashimi
+TI  - A Sub-nW/kHz Relaxation Oscillator With Ratioed Reference and Sub-Clock Power Gated Comparator
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2019
+DO  - 10.1109/jssc.2019.2930360
+UR  - https://doi.org/10.1109/jssc.2019.2930360
+N1  - 采用比例参考与亚时钟门控比较器的 nW/kHz 张弛振荡器；高频比较器可以按相位门控以省功耗；但门控时序和比较器建立时间会影响精度。
+N1  - 54(11): 3097–3106
+ID  - E16
+ER  -
+
+TY  - JOUR
+AU  - Junghyup Lee
+AU  - Arup K. George
+AU  - Minkyu Je
+TI  - An Ultra-Low-Noise Swing-Boosted Differential Relaxation Oscillator in 0.18-μm CMOS
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2020
+DO  - 10.1109/jssc.2020.2987681
+UR  - https://doi.org/10.1109/jssc.2020.2987681
+N1  - 0.18 μm 超低噪声摆幅提升差分张弛振荡器；若毕设需要抖动/相位噪声图表，可借鉴“摆幅提升 + 差分”的测量与建模；但任务书首要指标是频率精度。
+N1  - 55(9): 2489–2497
+ID  - E17
+ER  -
+
+TY  - JOUR
+AU  - Jiawei Zheng
+AU  - Lin Cheng
+AU  - Junmin Jiang
+AU  - Wing‐Hung Ki
+TI  - Relaxation Oscillator With Dynamic Comparator and Slope-Boosting Technique
+JO  - IEEE Transactions on Circuits & Systems II Express Briefs
+PY  - 2018
+DO  - 10.1109/tcsii.2018.2855050
+UR  - https://doi.org/10.1109/tcsii.2018.2855050
+N1  - 采用动态比较器与斜率提升的低抖动张弛振荡器；动态比较器与斜率提升可同时改善功耗和抖动；适合作为 1 MHz 比较器设计的参考。
+N1  - 65(10): 1330–1334
+ID  - E18
+ER  -
+
+TY  - CONF
+AU  - Dmytro Cherniak
+AU  - Roberto Nonis
+AU  - Fabio Padovan
+TI  - A precision 140MHz relaxation oscillator in 40nm CMOS with 28ppm/°C frequency stability for automotive SoC applications
+T2  - Digest of papers - IEEE Radio Frequency Integrated Circuits Symposium
+PY  - 2017
+DO  - 10.1109/rfic.2017.7969016
+UR  - https://doi.org/10.1109/rfic.2017.7969016
+N1  - 40 nm CMOS、140 MHz、28 ppm/°C 汽车级张弛振荡器；证明 40 nm 可以做宽温高稳定张弛振荡器；但其 1.2 V 核心器件和 140 MHz 与 3.3 V、1 MHz 的任务不同。
+N1  - : 57–60
+ID  - E19
+ER  -
+
+TY  - CONF
+AU  - Wojciech Mrzyglod
+AU  - Piotr Kmon
+TI  - A 50 MHz, 46 μW, 0.28% Accuracy, 67 ppm/°C Relaxation Oscillator in 40nm CMOS Process for Multichannel Integrated Biomedical Recording System
+T2  - International Conference Mixed Design of Integrated Circuits and Systems
+PY  - 2022
+DO  - 10.23919/mixdes55591.2022.9838079
+UR  - https://doi.org/10.23919/mixdes55591.2022.9838079
+N1  - 40 nm CMOS、50 MHz、67 ppm/°C 生物医学记录系统张弛振荡器；40 nm 的“数字修调电容 + 精密电流基准”可在 50 MHz 达到 0.28% 工艺精度，但修调是达到精度的关键。
+N1  - : 68–72
+ID  - E20
+ER  -
+
+TY  - CONF
+AU  - Xuan Zhang
+AU  - David M. Brooks
+AU  - Gu-Yeon Wei
+TI  - A 20μW 10MHz relaxation oscillator with adaptive bias and fast self-calibration in 40nm CMOS for micro-aerial robotics application
+T2  - IEEE Asian Solid-State Circuits Conference (A-SSCC)
+PY  - 2013
+DO  - 10.1109/asscc.2013.6691075
+UR  - https://doi.org/10.1109/asscc.2013.6691075
+N1  - 40 nm CMOS、20 μW、10 MHz 自适应偏置与快速自校准张弛振荡器；与任务书 3.3 V、40 nm 最接近的供电条件；说明 40 nm 在 3–4.1 V 下可工作，但需自适应偏置/特殊器件处理。
+N1  - : 433–436
+ID  - E21
+ER  -
+
+TY  - CONF
+AU  - William Teles Medeiros
+AU  - Hamilton Duarte Klimach
+AU  - Sérgio Bampi
+TI  - A 40 nW 32.7 kHz CMOS Relaxation Oscillator with Comparator Offset Cancellation for Ultra-Low Power applications
+T2  - IEEE Latin American Symposium on Circuits and Systems (LASCAS)
+PY  - 2020
+DO  - 10.1109/lascas45839.2020.9069038
+UR  - https://doi.org/10.1109/lascas45839.2020.9069038
+N1  - TSMC 40 nm、40 nW、32.7 kHz 比较器失调抵消张弛振荡器；同一 TSMC 40 nm 平台上的失调抵消先例；但仿真、0.6 V、kHz 级，不能直接证明 3.3 V/1 MHz。
+N1  - : 1–4
+ID  - E22
+ER  -
+
+TY  - JOUR
+AU  - Yizhuo Liao
+AU  - Pak Kwong CHAN
+TI  - A 1.1 V 25 ppm/°C Relaxation Oscillator with 0.045%/V Line Sensitivity for Low Power Applications
+JO  - Journal of Low Power Electronics and Applications
+PY  - 2023
+DO  - 10.3390/jlpea13010015
+UR  - https://doi.org/10.3390/jlpea13010015
+N1  - 40 nm、1.1 V、25 ppm/°C 低线敏张弛振荡器；本资料包中最关键的 40 nm 量化证据：未修调工艺离散约 9.86%，因此“PVT <5%”必须明确修调前提；复合电阻 + CTAT 延迟是可选补偿组合。
+N1  - 13(1): 15
+ID  - E23
+ER  -
+
+TY  - JOUR
+AU  - Kunpeng Xu
+AU  - Hongguang Dai
+AU  - Zhanxia Wu
+AU  - Zhibo Huang
+AU  - Guoqiang Zhang
+AU  - Xiaopeng Yu
+AU  - Wechang Wang
+AU  - Gang Xuan
+TI  - Reliability Enhancement Methods for Relaxation Oscillator with Delay Time Cancellation
+JO  - Journal of Low Power Electronics and Applications
+PY  - 2024
+DO  - 10.3390/jlpea14040047
+UR  - https://doi.org/10.3390/jlpea14040047
+N1  - 带延时抵消的张弛振荡器可靠性增强方法；提供从“电路技巧”走向“可制造性”的完整清单：失调修调、错误恢复、频率修调。你的毕设可把“版图 + PEX + 前後仿对照”作为对该文的增量。
+N1  - 14(4): 47
+ID  - E24
+ER  -
+
+TY  - JOUR
+AU  - Zhibo Huang
+AU  - Kunpeng Xu
+AU  - Hongguang Dai
+AU  - Zhanxia Wu
+AU  - Xiaopeng Yu
+AU  - Guoqiang Zhang
+TI  - Methods for Designing High-Precision Relaxation Oscillator
+JO  - Micromachines
+PY  - 2025
+DO  - 10.3390/mi16040364
+UR  - https://doi.org/10.3390/mi16040364
+N1  - 高精度张弛振荡器设计方法：低功耗延时抵消与电流比调节；与任务书同代的 40 nm 高精度方案，且给出可操作的公式与 6+8 bit 修调；但电源是 2.1–2.5 V，需要改造到 3.3 V 并补版图/PEX。
+N1  - 16(4): 364
+ID  - E25
+ER  -
+
+TY  - JOUR
+AU  - Zena Zhang
+AU  - Mei Jiang
+AU  - Feilong Cao
+TI  - High Precision RC Relaxation Oscillator for Wide Supply Voltage Swing from 2.5V to 5.5V
+JO  - None
+PY  - 2022
+DO  - 10.1109/iccs56666.2022.9936428
+UR  - https://doi.org/10.1109/iccs56666.2022.9936428
+N1  - 2.5–5.5 V 宽电源摆幅的高精度 RC 张弛振荡器；宽电源范围下“让延迟随电源自补偿”的思路，可用于 3.3 V ±10% 的电压前馈/偏置；但温度仍靠电阻平衡。
+N1  - : 43–47
+ID  - E26
+ER  -
+
+TY  - CONF
+AU  - Shihui Ke
+AU  - Q. D. Wu
+AU  - Liang Lan
+AU  - Chang Chen
+AU  - Zhihao Zhang
+AU  - Gary Zhang
+TI  - A 2 MHz High Stability On-Chip Relaxation Oscillator with a 2.5-5.5-V Voltage Supply
+T2  - IEEE MTT-S International Wireless Symposium (IWS)
+PY  - 2024
+DO  - 10.1109/iws61525.2024.10713649
+UR  - https://doi.org/10.1109/iws61525.2024.10713649
+N1  - 2.5–5.5 V 高稳定片上 2 MHz 张弛振荡器；VAF + 数字修调的宽电源方案与任务书供电范围相近；可用于对比“VAF vs 双电容 DTC”。
+N1  - : 1–3
+ID  - E27
+ER  -
+
+TY  - CONF
+AU  - Wei Zhou
+AU  - Wang Ling Goh
+AU  - Yuan Gao
+TI  - A 1.6MHz Swing-Boosted Relaxation Oscillator with ±0.15%/V 23.4ppm/°C Frequency Inaccuracy using Voltage-to-Delay Feedback
+T2  - IEEE International Symposium on Circuits and Systems proceedings
+PY  - 2019
+DO  - 10.1109/iscas.2019.8702607
+UR  - https://doi.org/10.1109/iscas.2019.8702607
+N1  - 1.6 MHz 摆幅提升、电压-延迟反馈张弛振荡器；1.6 MHz 的电压-延迟反馈和摆幅提升组合，与目标频率接近；但其 0–90 °C、1.2–1.52 V 范围较窄。
+N1  - 2019: 1–4
+ID  - E28
+ER  -
+
+TY  - JOUR
+AU  - Youngwoo Ji
+AU  - Jiawei Liao
+AU  - Sina Arjmandpour
+AU  - Alessandro Novello
+AU  - Jae‐Yoon Sim
+AU  - Taekwang Jang
+TI  - An R-RC Oscillator Achieving Second-Order Temperature Compensation and Oscillating Independently From the Comparator and Reset Delays
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2025
+DO  - 10.1109/jssc.2025.3587690
+UR  - https://doi.org/10.1109/jssc.2025.3587690
+N1  - 二阶温度补偿且不受比较器/复位延迟影响的 R-RC 振荡器；用 DLL 将延迟从频率定义中“移除”是更彻底的路线；如果毕设团队有 DLL 经验，可作为高精度备选。
+N1  - 61(3): 1194–1203
+ID  - E29
+ER  -
+
+TY  - JOUR
+AU  - Chuanhang Shao
+AU  - Min Song
+AU  - Zhen Zhang
+AU  - Jichao Sui
+AU  - Ming Zhang
+AU  - Yin Zhang
+AU  - Zhangqing He
+AU  - Meilin Wan
+TI  - A High-Precision Reference-Free Relaxation Oscillator With Supply-Tracking Switching Threshold
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+PY  - 2026
+DO  - 10.1109/tvlsi.2026.3682877
+UR  - https://doi.org/10.1109/tvlsi.2026.3682877
+N1  - 采用电源跟踪开关阈值的高精度无基准张弛振荡器；3.0–3.6 V 下 0.4% 电源偏差，直接对应 3.3 V ±10%；但温漂 1.88% 离 5% 仍留有余量但需优化；其“无基准”思路可减少模块。
+N1  - 34(7): 2074–2085
+ID  - E30
+ER  -
+
+TY  - CONF
+AU  - Yueduo Liu
+AU  - Zihao Zhu
+AU  - Xinyu Yang
+AU  - Rongxin Bao
+AU  - Zehao Zhang
+AU  - Hongshuai Zhang
+AU  - Jiaxin Liu
+AU  - Zheng Wang
+AU  - Mingkang Zhang
+AU  - Na Yan
+AU  - Jun Yin
+AU  - Pui-In Mak
+AU  - Shiheng Yang
+TI  - A 0.4μW/MHz Reference-Replication-Based RC Oscillator with Path-Delay and Comparator-Offset Cancellation Achieving 9.83ppm/°C from -40 to 125°C
+T2  - 2025 IEEE International Solid-State Circuits Conference (ISSCC)
+PY  - 2025
+DO  - 10.1109/isscc49661.2025.10904801
+UR  - https://doi.org/10.1109/isscc49661.2025.10904801
+N1  - 0.4 μW/MHz 参考复制型 RC 振荡器：路径延迟与比较器失调抵消；代表 2025 年“开环 + 复制补偿”的最新方向；与 LPDTC 同属“用复制路径抵消非理想”，但具体实现不同。
+ID  - E31
+ER  -
+
+TY  - JOUR
+AU  - Jianlin Xia
+AU  - Yongjia Li
+AU  - Weiyue Qu
+AU  - Zhongyuan Fang
+AU  - Jin Gang Wu
+AU  - Feng Ying Lin
+AU  - Encheng Zhu
+AU  - Weifeng Sun
+TI  - A 870 ppm/V 53 ppm/°C 7 MHz Non-Trimmed RC Relaxation Oscillator Using Mixed-Signal Compensation Loop From - 40 °C to 165 °C
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2025
+DO  - 10.1109/tcsi.2024.3521928
+UR  - https://doi.org/10.1109/tcsi.2024.3521928
+N1  - 7 MHz 非修调 RC 张弛振荡器：混合信号补偿环、−40–165 °C；“非修调 + 数字辅助混合信号环”可达到 53 ppm/°C 平均，但这是 BCD 工艺，且 DPI 误差 6.4% 提示鲁棒性测试应纳入；其校准环复杂度高于普通开环。
+N1  - 72(9): 4550–4559
+ID  - E32
+ER  -
+
+TY  - JOUR
+AU  - Wenbo Zhang
+AU  - Fantao Wang
+AU  - Junyi Liu
+AU  - Yanzhao Ma
+TI  - A Delay-Compensated RC Oscillator With Constant Ramp Peak-Voltage Achieving 23-ppm/°C Temperature Coefficient From −40 to 100 °C
+JO  - IEEE Solid-State Circuits Letters
+PY  - 2026
+DO  - 10.1109/lssc.2026.3738818
+UR  - https://doi.org/10.1109/lssc.2026.3738818
+N1  - 采用恒定斜坡峰值电压的延迟补偿 RC 振荡器，23 ppm/°C；“调基线而非调延迟”是另一种反馈视角；但 2.7%/V 线敏较高，说明温度与电源需要分开优化。
+N1  - 9: 274–277
+ID  - E33
+ER  -
+
+TY  - CONF
+AU  - Jiakun Sun
+AU  - Yao Li
+AU  - Yiqiang Zhao
+TI  - A 50-MHz 7.8 ppm/°C Relaxation Oscillator Using Comparator Offset and Delay Cancellation Techniques
+T2  - IEEE International Conference on Electron Devices and Solid-State Circuits (EDSSC)
+PY  - 2026
+DO  - 10.1109/edssc70455.2026.11736618
+UR  - https://doi.org/10.1109/edssc70455.2026.11736618
+N1  - 50 MHz、7.8 ppm/°C 比较器失调与延迟抵消张弛振荡器；分段曲率补偿是提高宽温精度的有效数字/模拟混合手段；后仿 7.8 ppm/°C 可作为 1 MHz 论文的高精度目标参考，但需实测验证。
+N1  - : 241–243
+ID  - E34
+ER  -
+
+TY  - CONF
+AU  - Myungjoon Choi
+AU  - Suyoung Bang
+AU  - Taekwang Jang
+AU  - David T. Blaauw
+AU  - Dennis Sylvester
+TI  - A 99nW 70.4kHz resistive frequency locking on-chip oscillator with 27.4ppm/ºC temperature stability
+T2  - Symposium on VLSI Circuits
+PY  - 2015
+DO  - 10.1109/vlsic.2015.7231271
+UR  - https://doi.org/10.1109/vlsic.2015.7231271
+N1  - 99 nW、70.4 kHz 电阻式频率锁定片上振荡器，27.4 ppm/°C；FLL 路线的早期代表作，与 R03 同一团队；适合作为“无比较器环”的对照。
+N1  - 2015: C238–C239
+ID  - E35
+ER  -
+
+TY  - CONF
+AU  - Kunil Choe
+AU  - Olivier Daniel Bernal
+AU  - David Nuttman
+AU  - Minkyu Je
+TI  - A precision relaxation oscillator with a self-clocked offset-cancellation scheme for implantable biomedical SoCs
+T2  - Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+PY  - 2009
+DO  - 10.1109/isscc.2009.4977478
+UR  - https://doi.org/10.1109/isscc.2009.4977478
+N1  - 自时钟失调消除方案，面向植入式生物医学 SoC 的精密张弛振荡器；失调消除的早期代表。
+N1  - : 402–403
+ID  - E36
+ER  -
+
+TY  - CONF
+AU  - Keishi Tsubaki
+AU  - Tetsuya Hirose
+AU  - Nobutaka Kuroki
+AU  - Masahiro Numa
+TI  - A 32.55-kHz, 472-nW, 120ppm/°C, fully on-chip, variation tolerant CMOS relaxation oscillator for a real-time clock application
+T2  - European Solid-State Circuits Conference (ESSCIRC)
+PY  - 2013
+DO  - 10.1109/esscirc.2013.6649136
+UR  - https://doi.org/10.1109/esscirc.2013.6649136
+N1  - 32.55 kHz、472 nW、120 ppm/°C；0.18 μm；通过失调与延时补偿结构实现 RTC 用片上时钟。
+N1  - : 315–318
+ID  - E37
+ER  -
+
+TY  - CONF
+AU  - Anand Savanth
+AU  - James Myers
+AU  - Alex S. Weddell
+AU  - David Flynn
+AU  - Bashir M. Al‐Hashimi
+TI  - A 0.68nW/kHz supply-independent Relaxation Oscillator with ±0.49%/V and 96ppm/°C stability
+T2  - Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+PY  - 2017
+DO  - 10.1109/isscc.2017.7870278
+UR  - https://doi.org/10.1109/isscc.2017.7870278
+N1  - 0.68 nW/kHz 电源无关张弛振荡器；±0.49%/V、96 ppm/°C；展示低功耗电源抑制设计。
+N1  - 2017: 96–97
+ID  - E38
+ER  -
+
+TY  - CONF
+AU  - Jahyun Koo
+AU  - Kyoung-Sik Moon
+AU  - Byungsub Kim
+AU  - Hong-June Park
+AU  - Jae‐Yoon Sim
+TI  - A quadrature relaxation oscillator with a process-induced frequency-error compensation loop
+T2  - Digest of technical papers/Digest of technical papers - IEEE International Solid-State Circuits Conference
+PY  - 2017
+DO  - 10.1109/isscc.2017.7870277
+UR  - https://doi.org/10.1109/isscc.2017.7870277
+N1  - 带工艺引起的频率误差补偿环的正交张弛振荡器；适合多相位时钟与工艺补偿研究。
+N1  - : 94–95
+ID  - E39
+ER  -
+
+TY  - JOUR
+AU  - Yian Chang
+AU  - Shen-Iuan Liu
+TI  - A 13.4-MHz Relaxation Oscillator With Temperature Compensation
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+PY  - 2019
+DO  - 10.1109/tvlsi.2019.2908204
+UR  - https://doi.org/10.1109/tvlsi.2019.2908204
+N1  - 13.4 MHz 数字温度补偿；TC 从 1098.7 降至 193.15 ppm/°C；±2%（−20–100 °C）；低相噪。
+N1  - 27(7): 1725–1729
+ID  - E40
+ER  -
+
+TY  - JOUR
+AU  - Yudong Zhang
+AU  - Woogeun Rhee
+AU  - Tae-Ik Kim
+AU  - Hojin Park
+AU  - Zhihua Wang
+TI  - A 0.35–0.5-V 18–152 MHz Digitally Controlled Relaxation Oscillator With Adaptive Threshold Calibration in 65-nm CMOS
+JO  - IEEE Transactions on Circuits & Systems II Express Briefs
+PY  - 2015
+DO  - 10.1109/tcsii.2015.2433531
+UR  - https://doi.org/10.1109/tcsii.2015.2433531
+N1  - 65 nm 数字控制张弛振荡器，0.35–0.5 V 下 18–152 MHz；自适应阈值校准解决低压启动与阈值漂移。
+N1  - 62(8): 736–740
+ID  - E41
+ER  -
+
+TY  - JOUR
+AU  - Zhentao Xu
+AU  - Wei Wang
+AU  - Ning Ning
+AU  - Wei Meng Lim
+AU  - Yang Liu
+AU  - Qi Yu
+TI  - A Supply Voltage and Temperature Variation-Tolerant Relaxation Oscillator for Biomedical Systems Based on Dynamic Threshold and Switched Resistors
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+PY  - 2014
+DO  - 10.1109/tvlsi.2014.2317722
+UR  - https://doi.org/10.1109/tvlsi.2014.2317722
+N1  - 动态阈值与开关电阻用于电源/温度容忍的张弛振荡器；生物医学应用；是架构级 PVT 补偿的早期尝试。
+N1  - 23(4): 786–790
+ID  - E42
+ER  -
+
+TY  - CONF
+AU  - Peiyu Chen
+AU  - Dai Li
+AU  - Zhanghao Yu
+AU  - Qing Jin
+AU  - Kaiyuan Yang
+TI  - A 0.84pJ/cycle Wheatstone Bridge Based CMOS RC Oscillator with Reconfigurable Frequencies
+T2  - Custom Integrated Circuits Conference
+PY  - 2019
+DO  - 10.1109/cicc.2019.8780148
+UR  - https://doi.org/10.1109/cicc.2019.8780148
+N1  - 惠斯通电桥型 RC 振荡器，67 kHz 下 9.6 ppm/°C、0.84 pJ/cycle；可通过电阻比重构频率。
+N1  - : 1–4
+ID  - E43
+ER  -
+
+TY  - JOUR
+AU  - Yuchen Wei
+AU  - Shiheng Yang
+AU  - Yueduo Liu
+AU  - Rongxin Bao
+AU  - Zihao Zhu
+AU  - Jiahui Lin
+AU  - Zehao Zhang
+AU  - Yong Chen
+AU  - Jun Yin
+AU  - Pui‐In Mak
+AU  - Qiang Li
+TI  - A 0.0043-mm2 0.085-μW/MHz Relaxation Oscillator Using Charge-Prestored Asymmetric Swings R-RC Network
+JO  - IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+PY  - 2023
+DO  - 10.1109/tvlsi.2023.3244549
+UR  - https://doi.org/10.1109/tvlsi.2023.3244549
+N1  - 电荷恢复型非对称摆幅 R-RC 网络；0.0043 mm²、0.085 μW/MHz；面积与能效基准。
+N1  - 31(8): 1248–1252
+ID  - E44
+ER  -
+
+TY  - CONF
+AU  - Lin Ma
+AU  - Kuan Chuang Koay
+AU  - Pak Kwong CHAN
+TI  - A merged window comparator based relaxation oscillator with low temperature coefficient
+T2  - IEEE International Symposium on Circuits and Systems proceedings
+PY  - 2017
+DO  - 10.1109/iscas.2017.8050737
+UR  - https://doi.org/10.1109/iscas.2017.8050737
+N1  - 合并窗口比较器实现低温度系数张弛振荡器；用拓扑合并减少比较器数量与失调影响。
+N1  - : 1–4
+ID  - E45
+ER  -
+
+TY  - CONF
+AU  - Jiacheng Wang
+AU  - Wang Ling Goh
+TI  - A 13.5-MHz relaxation oscillator with ±0.5% temperature stability for RFID application
+T2  - IEEE International Symposium on Circuits and Systems proceedings
+PY  - 2016
+DO  - 10.1109/iscas.2016.7539083
+UR  - https://doi.org/10.1109/iscas.2016.7539083
+N1  - 分裂电容 + 积分环抵消环路延迟，13.5 MHz 下 ±0.5% 温度稳定性；单比较器、单参考。
+N1  - : 2431–2434
+ID  - E46
+ER  -
+
+TY  - CONF
+AU  - Shuoying Yin
+AU  - Wenjie J. Feng
+AU  - Wenquan Q. Che
+AU  - Quan Xue
+TI  - A 16MHz RC Oscillator with a Frequency Inaccuracy of 24ppm/°C from −40°C to 125°C Adopting Only Positive Temperature Coefficient Resistors
+T2  - IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)
+PY  - 2023
+DO  - 10.1109/icta60488.2023.10364254
+UR  - https://doi.org/10.1109/icta60488.2023.10364254
+N1  - 40 nm、16 MHz、24 ppm/°C（−40–125 °C），仅使用正温度系数电阻；对 40 nm 电阻 TC 补偿有直接参考价值。
+N1  - : 148–149
+ID  - E47
+ER  -
+
+TY  - CONF
+AU  - Yi-Sheng Wang
+AU  - Chaojun Gao
+AU  - Li Liu
+TI  - A 2.5 V - 5.5 V, 800 kHz Relaxation Oscillator with Delay Cancellation Using Frequency to Voltage Feedback
+T2  - IEEE Advanced Information Technology, Electronic and Automation Control Conference (IAEAC)
+PY  - 2024
+DO  - 10.1109/iaeac59436.2024.10504018
+UR  - https://doi.org/10.1109/iaeac59436.2024.10504018
+N1  - 90 nm BCD、800 kHz、2.5–5.5 V；频压反馈抵消比较器与复位逻辑延迟；±0.7% 电源、±0.4% 温度变化。
+N1  - : 1272–1276
+ID  - E48
+ER  -
+
+TY  - JOUR
+AU  - Yongjia Li
+AU  - Jianlin Xia
+AU  - Cheng Feng
+AU  - Yifan Cao
+AU  - Jin Gang Wu
+AU  - Encheng Zhu
+AU  - Xiaofeng Sun
+AU  - Dejin Wang
+AU  - Long Zhang
+AU  - Zhongyuan Fang
+AU  - Weifeng Sun
+TI  - An 8.5 MHz 42 ppm/°C Relaxation Oscillator With Charge-Pump Delay Cancellation and Digital Chopping Demodulation
+JO  - IEEE Solid-State Circuits Letters
+PY  - 2025
+DO  - 10.1109/lssc.2025.3615833
+UR  - https://doi.org/10.1109/lssc.2025.3615833
+N1  - 8.5 MHz、42 ppm/°C；电荷泵延迟抵消 + 数字斩波解调；180 nm BCD 混合信号校准环。
+N1  - : 1
+ID  - E49
+ER  -
+
+TY  - JOUR
+AU  - Yongjuan Shi
+AU  - Xun Liu
+AU  - Chen Hu
+AU  - Xiyuan Tang
+AU  - Junmin Jiang
+TI  - A Dual Slope Boosted Relaxation Oscillator With 2.93 μJ/Cycle Energy Efficiency and 0.068% Period Jitter in 180 nm CMOS
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2025
+DO  - 10.1109/tcsi.2025.3557560
+UR  - https://doi.org/10.1109/tcsi.2025.3557560
+N1  - 2 MHz 双斜率增强张弛振荡器；0.068% 周期抖动、128 ppm/°C；更偏重抖动/能效而非全 PVT 精度。
+N1  - 72(6): 2520–2528
+ID  - E50
+ER  -
+
+TY  - JOUR
+AU  - Ryan P. Burns
+AU  - Patrick P. Mercier
+TI  - A 21.5-pW All-Dynamic Background-Calibrated Relaxation Oscillator With 0.59%/V Line Sensitivity From 350 mV to 1.2 V
+JO  - IEEE Journal of Solid-State Circuits
+PY  - 2026
+DO  - 10.1109/jssc.2026.3753214
+UR  - https://doi.org/10.1109/jssc.2026.3753214
+N1  - 21.5 pW 全动态背景校准；350 mV–1.2 V 线敏 0.59%/V；超低功耗睡眠定时器方向。
+N1  - : 1–17
+ID  - E51
+ER  -
+
+TY  - JOUR
+AU  - Ruhao Xia
+AU  - Kyu-Sang Park
+AU  - Ahmed E. Abdelrahman
+AU  - Nilanjan Pal
+AU  - Mostafa Gamal Ahmed
+AU  - Mohamed Badr Younis
+AU  - Yongxin Li
+AU  - Ji Shi
+AU  - Pavan Kumar Hanumolu
+TI  - An 8-ppm/°C 100-MHz RC Oscillator With Implicit Temperature Compensation and Resistor Aging Characterization
+JO  - IEEE Transactions on Circuits and Systems I: Regular Papers
+PY  - 2026
+DO  - 10.1109/tcsi.2026.3652827
+UR  - https://doi.org/10.1109/tcsi.2026.3652827
+N1  - 100 MHz、8 ppm/°C 隐式温度补偿 RC 振荡器；同时研究电阻老化表征，适合宽温高精度方向。
+N1  - 73(6): 3962–3974
+ID  - E52
+ER  -
+
+TY  - CONF
+AU  - Alessandro Lanteri
+AU  - Luca Sant
+AU  - Richard Gaggl
+AU  - Andrea Baschirotto
+TI  - A 1.2V, 0.25%/V, 50ppm/°C, 1% Precision, 500kHz Relaxation Oscillator in 55nm CMOS
+T2  - Conference on Ph.D. Research in Microelectronics and Electronics
+PY  - 2024
+DO  - 10.1109/prime61930.2024.10559682
+UR  - https://doi.org/10.1109/prime61930.2024.10559682
+N1  - 55 nm、500 kHz、1.2 V、0.25%/V、50 ppm/°C、1% 精度；低电压精密张弛振荡器。
+N1  - : 1–4
+ID  - E53
+ER  -
+
+TY  - CONF
+AU  - Ka‐Meng Lei
+AU  - Pui‐In Mak
+AU  - Rui Paulo Martins
+TI  - A 0.4 V 6.4 μW 3.3 MHz CMOS Bootstrapped Relaxation Oscillator with ±0.71% Frequency Deviation over −30 to 100 °C for Wearable and Sensing Applications
+T2  - IEEE International Symposium on Circuits and Systems proceedings
+PY  - 2018
+DO  - 10.1109/iscas.2018.8351650
+UR  - https://doi.org/10.1109/iscas.2018.8351650
+N1  - 0.4 V、6.4 μW、3.3 MHz 自举张弛振荡器；±0.71%（−30–100 °C）；超低压方向。
+N1  - : 1–5
+ID  - E54
+ER  -
+
+TY  - JOUR
+AU  - Jiho Lee
+AU  - Jae‐Yoon Sim
+TI  - A 1.43-nW 1.3-kHz Resistor-Less Relaxation Oscillator With 67.3-ppm/°C Stability
+JO  - IEEE Access
+PY  - 2025
+DO  - 10.1109/access.2025.3571938
+UR  - https://doi.org/10.1109/access.2025.3571938
+N1  - 无电阻 1.43 nW、1.3 kHz、67.3 ppm/°C；利用栅极漏电，属于超低功耗另一分支。
+N1  - 13: 89157–89163
+ID  - E55
+ER  -
+
+TY  - JOUR
+AU  - Hongtao Huang
+AU  - Chenchong Yuan
+AU  - Tong Chen
+AU  - Peng Tang
+AU  - Lu Ning
+AU  - Xinnuo Zhang
+AU  - Pengcheng He
+AU  - Longbiao Wang
+AU  - Peng Xu
+AU  - Chao Song
+AU  - Cheng Wu
+AU  - Warren Feng
+AU  - Xiongchuan Huang
+TI  - A 0.055-mm 2 250–750 MHz, 1.5-pJ/Cycle FLL-Based On-Chip Clock Generator With Second-Order Compensation and Reference Trimming Achieving ±0.156% Inaccuracy From –40 °C to 105 °C in 55-nm CMOS
+JO  - IEEE Transactions on Circuits & Systems II Express Briefs
+PY  - 2026
+DO  - 10.1109/tcsii.2026.3708470
+UR  - https://doi.org/10.1109/tcsii.2026.3708470
+N1  - 55 nm FLL 时钟发生器，250–750 MHz；二阶温度补偿与参考修调；21.5 ppm/°C；宽范围 FLL 参考。
+N1  - 73(8): 813–817
+ID  - E56
+ER  -
+
+TY  - JOUR
+AU  - Paul F. J. Geraedts
+AU  - Ed van Tuijl
+AU  - Eric A.M. Klumperink
+AU  - Gerard J. M. Wienk
+AU  - Bram Nauta
+TI  - Towards minimum achievable phase noise of relaxation oscillators
+JO  - International Journal of Circuit Theory and Applications
+PY  - 2012
+DO  - 10.1002/cta.1849
+UR  - https://doi.org/10.1002/cta.1849
+N1  - 张弛振荡器相位噪声基本极限与比较器 1/f 噪声分析；给出设计策略与解析模型。
+N1  - 42(3): 238–257
+ID  - E57
+ER  -
+
+TY  - JOUR
+AU  - Francesco Gagliardi
+AU  - Giuseppe Manfredini
+AU  - Andrea Ria
+AU  - Massimo Piotto
+AU  - Paolo Bruschi
+TI  - Low-Phase-Noise CMOS Relaxation Oscillators for On-Chip Timing of IoT Sensing Platforms
+JO  - Electronics
+PY  - 2022
+DO  - 10.3390/electronics11111794
+UR  - https://doi.org/10.3390/electronics11111794
+N1  - 先综述低相噪张弛振荡器拓扑，再提出 10 MHz 单比较器自阈值调整结构；适合做框图与噪声来源综述。
+N1  - 11(11): 1794
+ID  - E58
+ER  -
+
+TY  - JOUR
+AU  - S. Ali Hosseini Asl
+AU  - Reza E. Rad
+AU  - Arash Hejazi
+AU  - YoungGun Pu
+AU  - Kang‐Yoon Lee
+TI  - A 64-MHz 2.15-μW/MHz On-Chip Relaxation Oscillator with 130-ppm/°C Temperature Coefficient
+JO  - Electronics
+PY  - 2023
+DO  - 10.3390/electronics12051144
+UR  - https://doi.org/10.3390/electronics12051144
+N1  - 64 MHz、2.15 μW/MHz、130 ppm/°C 的片上张弛振荡器；高速低能效路线。
+N1  - 12(5): 1144
+ID  - E59
+ER  -
+
+TY  - JOUR
+AU  - Orazio Aiello
+TI  - On Standard Cell-Based Design for Dynamic Voltage Comparators and Relaxation Oscillators
+JO  - Chips
+PY  - 2025
+DO  - 10.3390/chips4030031
+UR  - https://doi.org/10.3390/chips4030031
+N1  - 2025 年标准单元型动态电压比较器与张弛振荡器设计；适合讨论数字友好/可综合实现。
+N1  - 4(3): 31
+ID  - E60
+ER  -
+
+TY  - JOUR
+AU  - Lidan Wang
+AU  - Chenchang Zhan
+TI  - 1V relaxation oscillator with integrated voltage and current reference
+JO  - Electronics Letters
+PY  - 2020
+DO  - 10.1049/el.2020.1855
+UR  - https://doi.org/10.1049/el.2020.1855
+N1  - 1 V 张弛振荡器集成电压与电流基准；减少片外基准与辅助模块。
+N1  - 56(20): 1035–1036
+ID  - E61
+ER  -
+
+TY  - JOUR
+AU  - Jun Sun
+AU  - Yan Han
+AU  - Yuji Qian
+TI  - A low power low supply sensitivity current-mode relaxation oscillator
+JO  - IEICE Electronics Express
+PY  - 2014
+DO  - 10.1587/elex.11.20140877
+UR  - https://doi.org/10.1587/elex.11.20140877
+N1  - 低电源灵敏度电流模张弛振荡器；电流模拓扑与线敏抑制的会议/期刊短文。
+N1  - 11(23): 20140877
+ID  - E62
+ER  -
+
+TY  - BOOK
+AU  - Behzad Razavi
+TI  - Design of Analog CMOS Integrated Circuits
+PB  - McGraw-Hill Education
+ET  - 2nd ed.
+PY  - 2017
+N1  - CMOS 模拟设计主线教材；比较器、电流镜、偏置、噪声与反馈分析的常用参考。
+ID  - B01
+ER  -
+
+TY  - BOOK
+AU  - Willy M. C. Sansen
+TI  - Analog Design Essentials
+PB  - Springer
+ET  - 1st ed.
+PY  - 2006
+N1  - 以设计直觉见长，适合配合电路结构选择、稳定性与版图章节阅读。
+ID  - B02
+ER  -
+
+TY  - BOOK
+AU  - Phillip E. Allen
+AU  - Douglas R. Holberg
+TI  - CMOS Analog Circuit Design
+PB  - Oxford University Press
+ET  - 3rd ed.
+PY  - 2011
+N1  - 比较器、开关电容、电流基准与频率补偿的系统讲解；适合支撑电流模/张弛拓扑。
+ID  - B03
+ER  -
+
+TY  - BOOK
+AU  - R. Jacob Baker
+TI  - CMOS: Circuit Design, Layout, and Simulation
+PB  - Wiley-IEEE Press
+ET  - 4th ed.
+PY  - 2019
+N1  - 从器件到版图与仿真的工程化细节；适合查 MOS 电容、电阻阵列、匹配与版图实现。
+ID  - B04
+ER  -
+
+TY  - BOOK
+AU  - Alan Hastings
+TI  - The Art of Analog Layout
+PB  - Pearson/Prentice Hall
+ET  - 2nd ed.
+PY  - 2006
+N1  - 模拟版图的匹配、共质心、保护环、寄生与器件失配的经典参考；版图章节的必读背景。
+ID  - B05
+ER  -
+
+TY  - BOOK
+AU  - Tony Chan Carusone
+AU  - David Johns
+AU  - Kenneth Martin
+TI  - Analog Integrated Circuit Design
+PB  - Wiley
+ET  - 2nd ed.
+PY  - 2012
+N1  - 反馈、稳定性、噪声与开关电容电路；适合 FLL/VAF 环路分析。
+ID  - B06
+ER  -
+
+TY  - BOOK
+AU  - Paul R. Gray
+AU  - Paul J. Hurst
+AU  - Stephen H. Lewis
+AU  - Robert G. Meyer
+TI  - Analysis and Design of Analog Integrated Circuits
+PB  - Wiley
+ET  - 5th ed.
+PY  - 2009
+N1  - 模拟集成电路分析的经典教材；适合补充失调、噪声、频率响应与反馈理论。
+ID  - B07
+ER  -
+
+TY  - BOOK
+AU  - Neil H. E. Weste
+AU  - David Money Harris
+TI  - CMOS VLSI Design: A Circuits and Systems Perspective
+PB  - Pearson
+ET  - 4th ed.
+PY  - 2011
+N1  - 数字逻辑、时序与物理设计；适合输出缓冲、数字修调与系统接口章节。
+ID  - B08
+ER  -
+
+TY  - BOOK
+AU  - Cadence Design Systems
+TI  - Spectre Circuit Simulator Reference
+PB  - Cadence Design Systems
+ET  - 版本随安装
+PY  - 随 PDK 环境
+N1  - 查阅 tran/cross/average/montecarlo 等语句与选项；具体版本以实验室安装为准。
+ID  - B09
+ER  -
+
+TY  - BOOK
+AU  - Cadence Design Systems
+TI  - Virtuoso Layout Suite XL User Guide
+PB  - Cadence Design Systems
+ET  - 版本随安装
+PY  - 随 PDK 环境
+N1  - Virtuoso 版图、XL 连接性、约束驱动布局与 PEX 视图使用说明。
+ID  - B10
+ER  -
+
+TY  - BOOK
+AU  - Siemens EDA
+TI  - Calibre nmDRC / nmLVS User's Manual
+PB  - Siemens EDA
+ET  - 版本随安装
+PY  - 随 PDK 环境
+N1  - DRC/LVS 规则检查、报告解读与修复流程；需按实验室 TSMC 40 nm PDK 的 deck 版本执行。
+ID  - B11
+ER  -
+
+TY  - BOOK
+AU  - Taiwan Semiconductor Manufacturing Company (TSMC)
+TI  - TSMC 40 nm CMOS Process Design Kit Documentation
+PB  - TSMC
+ET  - 受许可的 PDK 版本
+PY  - 随 PDK 环境
+N1  - 器件模型、电压域、MOM/MIM、电阻 TC、设计规则与 DRC/LVS/PEX deck；属受限资料，不在公开资料包中复制。
+ID  - B12
+ER  -

@@ -1,0 +1,25 @@
+﻿query,total_hits,retrieved,source,date
+relaxation oscillator,4489,100,OpenAlex title_and_abstract.search,2026-12-29
+temperature compensated relaxation oscillator,97,97,OpenAlex title_and_abstract.search,2026-12-29
+comparator delay relaxation oscillator,75,75,OpenAlex title_and_abstract.search,2026-12-29
+comparator offset relaxation oscillator,64,64,OpenAlex title_and_abstract.search,2026-12-29
+RC oscillator temperature stability,100,100,OpenAlex title_and_abstract.search,2026-12-29
+on-chip oscillator temperature coefficient,202,100,OpenAlex title_and_abstract.search,2026-12-29
+high precision relaxation oscillator,80,80,OpenAlex title_and_abstract.search,2026-12-29
+frequency-locked oscillator RC,131,100,OpenAlex title_and_abstract.search,2026-12-29
+RC oscillator frequency trimming,41,41,OpenAlex title_and_abstract.search,2026-12-29
+current-mode relaxation oscillator,134,100,OpenAlex title_and_abstract.search,2026-12-29
+relaxation oscillator supply voltage,288,100,OpenAlex title_and_abstract.search,2026-12-29
+sub-ppm relaxation oscillator,14,14,OpenAlex title_and_abstract.search,2026-12-29
+CMOS clock generator relaxation,18,18,OpenAlex title_and_abstract.search,2026-12-29
+resistor capacitor oscillator process variation,57,57,OpenAlex title_and_abstract.search,2026-12-29
+window comparator oscillator,39,39,OpenAlex title_and_abstract.search,2026-12-29
+differential relaxation oscillator,320,100,OpenAlex title_and_abstract.search,2026-12-29
+temperature-resistant relaxation oscillator,2,2,OpenAlex title_and_abstract.search,2026-12-29
+low power RC oscillator CMOS,207,100,OpenAlex title_and_abstract.search,2026-12-29
+integrated oscillator frequency reference CMOS,486,100,OpenAlex title_and_abstract.search,2026-12-29
+relaxation oscillator calibration,147,100,OpenAlex title_and_abstract.search,2026-12-29
+relaxation oscillator resistor temperature coefficient,49,49,OpenAlex title_and_abstract.search,2026-12-29
+RC time constant temperature compensation,22,22,OpenAlex title_and_abstract.search,2026-12-29
+fully integrated relaxation oscillator,67,67,OpenAlex title_and_abstract.search,2026-12-29
+precision on-chip clock source,158,100,OpenAlex title_and_abstract.search,2026-12-29
