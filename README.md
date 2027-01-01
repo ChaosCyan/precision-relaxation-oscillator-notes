@@ -1,8 +1,8 @@
 # 高精度张弛振荡器研究笔记
 
-**1 MHz、3.3 V、40 nm CMOS 的文献综述、35 篇精读、96 条文献与 Cadence 实施路线。**
+**1 MHz、3.3 V、40 nm CMOS 的文献综述、35 篇精读、96 条文献、Cadence 实施路线与方案级详细电路图。**
 
-本仓库是一个文档型研究仓库，记录高精度张弛振荡器课题的文献调研、误差分析、拓扑比较和版图验证方案。当前不包含已经流片的芯片、完整的晶体管级原理图或版图数据库。
+本仓库是一个文档型研究仓库，记录高精度张弛振荡器课题的文献调研、误差分析、拓扑比较、版图验证方案和方案级详细电路设计。当前不包含已经流片的芯片、最终晶体管网表或版图数据库。
 
 ## 设计目标
 
@@ -26,6 +26,18 @@
 
 完整的 96 条分类文献目录见 **[03 文献总目录](docs/03-annotated-bibliography.pdf)**；检索式、筛选过程和证据局限见 **[04 检索与核验](docs/04-search-methodology.pdf)**。开题、论文和答辩的写作建议见 **[06 研究与写作指南](docs/06-research-writing-guide.pdf)**。
 
+若直接看电路，先看 **[07 完整详细电路图](docs/07-complete-schematic.pdf)**（单页 30 × 20.67 英寸）和 **[08 电路设计说明](docs/08-detailed-circuit-notes.pdf)**（8 页，第 3 页为 A2 横向整页电路图，含公式、时序、模块说明与验证风险）；可编辑 PSD 与面板说明见 **[schematics/](schematics/README.md)**。
+
+## 详细电路图与设计说明
+
+![完整详细电路原理图预览](assets/detailed-schematic-preview.jpg)
+
+图纸在 M1–M8 顶层互连之外，把 M3–M8 展开为晶体管级、门级或开关级子图：双比较器的五管差分对与电流镜负载、启动注入与 RC POR、SR 锁存与非交叠时钟、三级 CMOS 输出缓冲、四个互补传输门及双定时电容、两组 8 bit 开关电容修调阵列。图纸为 **方案级详细原理图**，不是最终晶体管网表。
+
+- **[07 完整详细电路图（单页 PDF）](docs/07-complete-schematic.pdf)**：9000 × 6200 px、300 dpi 源图排版，30 × 20.67 英寸。
+- **[08 电路设计说明（8 页 PDF）](docs/08-detailed-circuit-notes.pdf)**：与图纸配套的公式、初值、工作原理、时序、M1–M8 模块说明、修调阵列和验证风险。
+- **[schematics/README.md](schematics/README.md)**：图层结构、各子图内容、PSD/PNG 用法与已知边界。
+
 ## 文件清单
 
 | 文件 | 内容 | 页数 |
@@ -37,6 +49,8 @@
 | [04-search-methodology.pdf](docs/04-search-methodology.pdf) | 检索式、筛选标准、核验记录与局限 | 5 |
 | [05-design-and-cadence.pdf](docs/05-design-and-cadence.pdf) | 电路与 Cadence 实施方案 | 9 |
 | [06-research-writing-guide.pdf](docs/06-research-writing-guide.pdf) | 开题/论文结构、25 个答辩问题、检查表 | 8 |
+| [07-complete-schematic.pdf](docs/07-complete-schematic.pdf) | 完整详细电路原理图（9000 × 6200 px 源图导出） | 1 |
+| [08-detailed-circuit-notes.pdf](docs/08-detailed-circuit-notes.pdf) | 方案级详细设计说明、公式、时序、模块说明与风险 | 8 |
 
 机器可读文件：
 
@@ -44,6 +58,8 @@
 - [`docs/references.ris`](docs/references.ris)：RIS 文献库
 - [`docs/references.csv`](docs/references.csv)：文献总表
 - [`docs/openalex-search-log.csv`](docs/openalex-search-log.csv)：24 个 OpenAlex 检索式记录
+
+可编辑图纸源文件见 [`schematics/`](schematics/README.md)：Photoshop PSD（9000 × 6200 px，300 dpi）、无损 PNG，以及各面板的说明。
 
 ## 技术主线
 
@@ -92,8 +108,14 @@ flowchart LR
 .
 ├─ README.md
 ├─ NOTICE.md
+├─ .gitattributes
 ├─ assets/
-│  └─ technical-route.png
+│  ├─ technical-route.png
+│  └─ detailed-schematic-preview.jpg
+├─ schematics/
+│  ├─ README.md
+│  ├─ precision-relaxation-oscillator.psd
+│  └─ precision-relaxation-oscillator.png
 └─ docs/
    ├─ 00-overview.pdf
    ├─ 01-literature-review.pdf
@@ -102,6 +124,8 @@ flowchart LR
    ├─ 04-search-methodology.pdf
    ├─ 05-design-and-cadence.pdf
    ├─ 06-research-writing-guide.pdf
+   ├─ 07-complete-schematic.pdf
+   ├─ 08-detailed-circuit-notes.pdf
    ├─ references.bib
    ├─ references.ris
    ├─ references.csv
@@ -110,7 +134,8 @@ flowchart LR
 
 ## 范围与限制
 
-- 本仓库是文献研究和设计规划资料，不包含已经完成的晶体管级电路、仿真数据库、版图或测试芯片。
+- 本仓库包含文献研究、设计规划与方案级详细电路图，但不包含完成器件尺寸定标的最终晶体管网表、仿真数据库、版图或测试芯片。
+- 详细图中的 M5 输入斩波为 4×TG 等效块，M6 的 HOLD/复位分配为行为级块；这些部分尚未确定到门级拓扑。
 - 10 pF、36 μA、1.8 V 和 8 bit 修调都是初步计算，需要根据实际 PDK、版图寄生和仿真结果重新确定。
 - 文献笔记主要基于论文摘要和少量开放获取全文；只看到摘要的记录在卡片中标明了证据边界。
 - 不声称“首次提出”“完全优化”或“已经流片验证”。
@@ -122,4 +147,4 @@ flowchart LR
 
 ## 状态
 
-文献调研和架构规划已完成；晶体管级设计、版图、前后仿和流片验证属于后续工作。欢迎通过 Issue 指出文献或技术错误。
+文献调研、架构规划和方案级详细电路图已完成；器件尺寸定标、最终晶体管网表、版图、前后仿和流片验证属于后续工作。欢迎通过 Issue 指出文献或技术错误。
